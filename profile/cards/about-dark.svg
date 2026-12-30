@@ -33,26 +33,26 @@
     <line class="branch" x1="48" y1="78" x2="48" y2="192" stroke="#9A1218" stroke-width="2.5" stroke-linecap="round"/>
     <g class="row" style="animation-delay:0.00s">
         <circle cx="48" cy="78" r="6" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">a903395</text>
+        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">62c3ab5</text>
         <text x="148" y="82" font-size="14" fill="#FBF3EC">Update profile README with animated red SVG cards<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
         <text x="1240" y="82" text-anchor="end" font-size="12" fill="#A98F8B">just now</text>
       </g>
 <g class="row" style="animation-delay:0.22s">
         <circle cx="48" cy="116" r="6" fill="#140A0B" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">75c1518</text>
-        <text x="148" y="120" font-size="14" fill="#FBF3EC">chore: sync asnaf-backend and asnaf-frontend from standalone reposito…</text>
-        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#A98F8B">25d ago</text>
+        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">a903395</text>
+        <text x="148" y="120" font-size="14" fill="#FBF3EC">Update profile README with animated red SVG cards</text>
+        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#A98F8B">17m ago</text>
       </g>
 <g class="row" style="animation-delay:0.44s">
         <circle cx="48" cy="154" r="6" fill="#140A0B" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">982e408</text>
-        <text x="148" y="158" font-size="14" fill="#FBF3EC">feat: initialize Asnaf unified repository with backend and frontend s…</text>
-        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#A98F8B">1mo ago</text>
+        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">75c1518</text>
+        <text x="148" y="158" font-size="14" fill="#FBF3EC">chore: sync asnaf-backend and asnaf-frontend from standalone reposito…</text>
+        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#A98F8B">25d ago</text>
       </g>
 <g class="row" style="animation-delay:0.66s">
         <circle cx="48" cy="192" r="6" fill="#140A0B" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">0c20eaf</text>
-        <text x="148" y="196" font-size="14" fill="#FBF3EC">Initial commit</text>
+        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">982e408</text>
+        <text x="148" y="196" font-size="14" fill="#FBF3EC">feat: initialize Asnaf unified repository with backend and frontend s…</text>
         <text x="1240" y="196" text-anchor="end" font-size="12" fill="#A98F8B">1mo ago</text>
       </g>
   
