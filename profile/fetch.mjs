@@ -151,8 +151,11 @@ async function fetchLatestCommits(limit = 4) {
       // Skip unrelated authors when reading collaborator repos
       const authorLogin = c?.author?.user?.login;
       if (authorLogin && authorLogin.toLowerCase() !== username.toLowerCase()) continue;
+      // Skip automated profile-card update commits from the bot
+      if (authorLogin && authorLogin.toLowerCase() === "github-actions[bot]") continue;
       const headline = String(c.messageHeadline || "").trim();
       if (!headline) continue;
+      if (headline.toLowerCase() === "update profile cards") continue;
       all.push({
         hash: String(c.oid || "").slice(0, 7),
         title: headline,
