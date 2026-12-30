@@ -24,16 +24,20 @@
   "stack": [
     { "name": "Python", "slug": "python" },
     { "name": "Django", "slug": "django" },
-    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Flask", "slug": "flask" },
+    { "name": "MySQL", "slug": "mysql" },
     { "name": "SQLite", "slug": "sqlite" },
-    { "name": "JavaScript", "slug": "javascript" },
-    { "name": "HTML5", "slug": "html5" },
-    { "name": "CSS", "slug": "css" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "Elasticsearch", "slug": "elasticsearch" },
+    { "name": "MinIO", "slug": "minio" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Ubuntu", "slug": "ubuntu" },
     { "name": "Git", "slug": "git" },
     { "name": "GitHub", "slug": "github" },
-    { "name": "Linux", "slug": "linux" },
-    { "name": "Docker", "slug": "docker" },
-    { "name": "REST API", "slug": "fastapi" }
+    { "name": "Vue.js", "slug": "vuedotjs" },
+    { "name": "Quasar", "slug": "quasar" },
+    { "name": "HTML5", "slug": "html5" }
   ],
   "projects": [
     {
