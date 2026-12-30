@@ -33,27 +33,27 @@
     <line class="branch" x1="48" y1="78" x2="48" y2="192" stroke="#F08A80" stroke-width="2.5" stroke-linecap="round"/>
     <g class="row" style="animation-delay:0.00s">
         <circle cx="48" cy="78" r="6" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">c79d0da</text>
-        <text x="148" y="82" font-size="14" fill="#1E0B0C">Replace Instagram with Website and link Email directly to Gmail<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
-        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">just now</text>
+        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">04b253a</text>
+        <text x="148" y="82" font-size="14" fill="#1E0B0C">chore: import ARTEX project source<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">5h ago</text>
       </g>
 <g class="row" style="animation-delay:0.22s">
         <circle cx="48" cy="116" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">f72e501</text>
-        <text x="148" y="120" font-size="14" fill="#1E0B0C">Update social links, fix LinkedIn icon, and clean card spacing</text>
-        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">9m ago</text>
+        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">512bda2</text>
+        <text x="148" y="120" font-size="14" fill="#1E0B0C">Initial commit</text>
+        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">5h ago</text>
       </g>
 <g class="row" style="animation-delay:0.44s">
         <circle cx="48" cy="154" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">bac3b20</text>
-        <text x="148" y="158" font-size="14" fill="#1E0B0C">Update featured public projects</text>
-        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#7A5E5A">16m ago</text>
+        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">c79d0da</text>
+        <text x="148" y="158" font-size="14" fill="#1E0B0C">Replace Instagram with Website and link Email directly to Gmail</text>
+        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#7A5E5A">10h ago</text>
       </g>
 <g class="row" style="animation-delay:0.66s">
         <circle cx="48" cy="192" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">2626d2a</text>
-        <text x="148" y="196" font-size="14" fill="#1E0B0C">Update tech stack to 16 selected skills</text>
-        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#7A5E5A">27m ago</text>
+        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">f72e501</text>
+        <text x="148" y="196" font-size="14" fill="#1E0B0C">Update social links, fix LinkedIn icon, and clean card spacing</text>
+        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#7A5E5A">10h ago</text>
       </g>
   
 </svg>
