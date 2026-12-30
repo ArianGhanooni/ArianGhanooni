@@ -52,52 +52,15 @@ I love understanding **how things work at a deep level**—especially in tech. S
 </p>
 
 <p align="center">
-<a href="https://github.com/ArianGhanooni/Asymmetric-Key-Encryption"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
-  <img alt="Asymmetric-Key-Encryption" src="profile/cards/project-0-dark.svg" width="49%" />
-</picture></a>
-<a href="https://github.com/ArianGhanooni/ArianGhanooni.github.io"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="ArianGhanooni.github.io" src="profile/cards/project-1-dark.svg" width="49%" />
-</picture></a>
+<a href="https://github.com/ArianGhanooni/Asymmetric-Key-Encryption"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" /><img alt="Asymmetric-Key-Encryption" src="profile/cards/project-0-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/ArianGhanooni/ArianGhanooni.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" /><img alt="ArianGhanooni.github.io" src="profile/cards/project-1-dark.svg" width="49%" /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/ArianGhanooni/Serial-Validator"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="Serial-Validator" src="profile/cards/project-2-dark.svg" width="49%" />
-</picture></a>
-<a href="https://github.com/ArianGhanooni/ArianGhanooni"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="ArianGhanooni" src="profile/cards/project-3-dark.svg" width="49%" />
-</picture></a>
+<a href="https://github.com/ArianGhanooni/Serial-Validator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" /><img alt="Serial-Validator" src="profile/cards/project-2-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/ArianGhanooni/ArianGhanooni"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" /><img alt="ArianGhanooni" src="profile/cards/project-3-dark.svg" width="49%" /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://instagram.com/YOUR_HANDLE"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg" />
-  <img alt="Instagram" src="profile/cards/link-0-dark.svg" width="23%" />
-</picture></a>
-<a href="https://github.com/ArianGhanooni"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
-  <img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23%" />
-</picture></a>
-<a href="https://www.linkedin.com/in/arnghn/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
-  <img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="23%" />
-</picture></a>
-<a href="mailto:you@example.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
-  <img alt="Email" src="profile/cards/link-3-dark.svg" width="23%" />
-</picture></a>
+<a href="https://www.linkedin.com/in/arnghn/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg" /><img alt="LinkedIn" src="profile/cards/link-0-dark.svg" width="24%" /></picture></a>&nbsp;<a href="https://t.me/ArnGhn"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" /><img alt="Telegram" src="profile/cards/link-1-dark.svg" width="24%" /></picture></a>&nbsp;<a href="mailto:ghanooni.ari@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" /><img alt="Email" src="profile/cards/link-2-dark.svg" width="24%" /></picture></a>&nbsp;<a href="https://www.instagram.com/arnghn/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" /><img alt="Instagram" src="profile/cards/link-3-dark.svg" width="24%" /></picture></a>
 </p>
 
 <p align="center">
