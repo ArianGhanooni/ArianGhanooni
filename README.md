@@ -6,22 +6,11 @@
 </picture>
 </p>
 
-## <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/icon-rocket-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/icon-rocket-light.svg" />
-  <img alt="About Me icon" src="profile/cards/icon-rocket-dark.svg" width="20" />
-</picture> About Me
-I'm a passionate and motivated Computer Engineering student with a focus on **Software Engineering**.  
-Currently, I’m building a strong foundation in **backend development with Python**, while also exploring databases and frameworks like **Django**. Alongside coding, I actively share my **personal projects** on GitHub to document my journey.  
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/icon-rocket-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/icon-rocket-light.svg" /><img alt="About Me icon" src="profile/cards/icon-rocket-dark.svg" width="20" valign="middle" /></picture> About Me</h2>
 
----
+I'm **Arian Ghanooni** — and I'll always consider myself a student of the programming world. I hold a bachelor's degree in **Computer Software Engineering**, and my endless passion for **Machine Learning** and the **Internet of Things (IoT)** has been the driving force behind my studies and work. I'm always eager to connect and collaborate with skilled professionals and experts across the globe.
 
-## <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/icon-bulb-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/icon-bulb-light.svg" />
-  <img alt="What Drives Me icon" src="profile/cards/icon-bulb-dark.svg" width="20" />
-</picture> What Drives Me
-I love understanding **how things work at a deep level**—especially in tech. Solving problems through code and seeing ideas turn into reality is what excites me the most.  
+I love understanding **how things work at a deep level**—especially in tech. Solving problems through code and seeing ideas turn into reality is what excites me the most.
 
 ---
 

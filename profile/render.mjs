@@ -746,18 +746,17 @@ function buildReadme(config) {
     .map((l, idx) => `<a href="${esc(l.url)}">${pictureTag(`link-${idx}`, l.label, "23%")}</a>`)
     .join("\n");
 
+  const rocketInline = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/icon-rocket-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/icon-rocket-light.svg" /><img alt="About Me icon" src="profile/cards/icon-rocket-dark.svg" width="20" valign="middle" /></picture>`;
+
   return `<p align="center">
 ${pictureTag("header", config.name, "100%")}
 </p>
 
-## ${pictureTag("icon-rocket", "About Me icon", "20")} About Me
-I'm a passionate and motivated Computer Engineering student with a focus on **Software Engineering**.  
-Currently, I’m building a strong foundation in **backend development with Python**, while also exploring databases and frameworks like **Django**. Alongside coding, I actively share my **personal projects** on GitHub to document my journey.  
+<h2>${rocketInline} About Me</h2>
 
----
+I'm **Arian Ghanooni** — and I'll always consider myself a student of the programming world. I hold a bachelor's degree in **Computer Software Engineering**, and my endless passion for **Machine Learning** and the **Internet of Things (IoT)** has been the driving force behind my studies and work. I'm always eager to connect and collaborate with skilled professionals and experts across the globe.
 
-## ${pictureTag("icon-bulb", "What Drives Me icon", "20")} What Drives Me
-I love understanding **how things work at a deep level**—especially in tech. Solving problems through code and seeing ideas turn into reality is what excites me the most.  
+I love understanding **how things work at a deep level**—especially in tech. Solving problems through code and seeing ideas turn into reality is what excites me the most.
 
 ---
 
@@ -893,8 +892,8 @@ async function main() {
   }
 
   await fs.mkdir(cardsDir, { recursive: true });
-  // Remove unused streak cards from previous draft if present
-  for (const old of ["streak-dark.svg", "streak-light.svg"]) {
+  // Remove unused cards/icons from previous drafts if present
+  for (const old of ["streak-dark.svg", "streak-light.svg", "icon-bulb-dark.svg", "icon-bulb-light.svg"]) {
     await fs.rm(path.join(cardsDir, old), { force: true });
   }
 
@@ -903,7 +902,6 @@ async function main() {
     const outputs = [
       ["header", renderHeader(config, theme)],
       ["icon-rocket", renderSmallIcon("rocket", theme)],
-      ["icon-bulb", renderSmallIcon("bulb", theme)],
       ["about", await renderAbout(data, theme)],
       ["stack", await renderStack(config, theme)],
       ["stats", await renderStats(data, theme)],
