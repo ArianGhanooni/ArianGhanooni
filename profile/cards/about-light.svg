@@ -33,27 +33,27 @@
     <line class="branch" x1="48" y1="78" x2="48" y2="192" stroke="#F08A80" stroke-width="2.5" stroke-linecap="round"/>
     <g class="row" style="animation-delay:0.00s">
         <circle cx="48" cy="78" r="6" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">e1d3e89</text>
-        <text x="148" y="82" font-size="14" fill="#1E0B0C">Filter bot commits and refresh cards every 6h<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">2626d2a</text>
+        <text x="148" y="82" font-size="14" fill="#1E0B0C">Update tech stack to 16 selected skills<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
         <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">just now</text>
       </g>
 <g class="row" style="animation-delay:0.22s">
         <circle cx="48" cy="116" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">62c3ab5</text>
-        <text x="148" y="120" font-size="14" fill="#1E0B0C">Update profile README with animated red SVG cards</text>
-        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">13m ago</text>
+        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">e1d3e89</text>
+        <text x="148" y="120" font-size="14" fill="#1E0B0C">Filter bot commits and refresh cards every 6h</text>
+        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">8m ago</text>
       </g>
 <g class="row" style="animation-delay:0.44s">
         <circle cx="48" cy="154" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">a903395</text>
+        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">62c3ab5</text>
         <text x="148" y="158" font-size="14" fill="#1E0B0C">Update profile README with animated red SVG cards</text>
-        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#7A5E5A">30m ago</text>
+        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#7A5E5A">21m ago</text>
       </g>
 <g class="row" style="animation-delay:0.66s">
         <circle cx="48" cy="192" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">ac727b3</text>
-        <text x="148" y="196" font-size="14" fill="#1E0B0C">CS50W Project 3: Mail</text>
-        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#7A5E5A">4h ago</text>
+        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">a903395</text>
+        <text x="148" y="196" font-size="14" fill="#1E0B0C">Update profile README with animated red SVG cards</text>
+        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#7A5E5A">38m ago</text>
       </g>
   
 </svg>
