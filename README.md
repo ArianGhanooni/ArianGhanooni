@@ -52,28 +52,28 @@ I love understanding **how things work at a deep level**—especially in tech. S
 </p>
 
 <p align="center">
-<a href="https://github.com/ArianGhanooni/ArianGhanooni.github.io"><picture>
+<a href="https://github.com/ArianGhanooni/Asymmetric-Key-Encryption"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
-  <img alt="ArianGhanooni.github.io" src="profile/cards/project-0-dark.svg" width="49%" />
+  <img alt="Asymmetric-Key-Encryption" src="profile/cards/project-0-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/ArianGhanooni"><picture>
+<a href="https://github.com/ArianGhanooni/ArianGhanooni.github.io"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="OrderWorder" src="profile/cards/project-1-dark.svg" width="49%" />
+  <img alt="ArianGhanooni.github.io" src="profile/cards/project-1-dark.svg" width="49%" />
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/ArianGhanooni"><picture>
+<a href="https://github.com/ArianGhanooni/Serial-Validator"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="hairline" src="profile/cards/project-2-dark.svg" width="49%" />
+  <img alt="Serial-Validator" src="profile/cards/project-2-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/ArianGhanooni"><picture>
+<a href="https://github.com/ArianGhanooni/ArianGhanooni"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="CS50 Web" src="profile/cards/project-3-dark.svg" width="49%" />
+  <img alt="ArianGhanooni" src="profile/cards/project-3-dark.svg" width="49%" />
 </picture></a>
 </p>
 
