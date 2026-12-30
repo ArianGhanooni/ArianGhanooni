@@ -75,24 +75,24 @@
   ],
   "links": [
     {
-      "label": "Instagram",
-      "slug": "instagram",
-      "url": "https://instagram.com/YOUR_HANDLE"
-    },
-    {
-      "label": "GitHub",
-      "slug": "github",
-      "url": "https://github.com/ArianGhanooni"
-    },
-    {
       "label": "LinkedIn",
       "slug": "linkedin",
       "url": "https://www.linkedin.com/in/arnghn/"
     },
     {
+      "label": "Telegram",
+      "slug": "telegram",
+      "url": "https://t.me/ArnGhn"
+    },
+    {
       "label": "Email",
       "slug": "gmail",
-      "url": "mailto:you@example.com"
+      "url": "mailto:ghanooni.ari@gmail.com"
+    },
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": "https://www.instagram.com/arnghn/"
     }
   ]
 }

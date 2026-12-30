@@ -127,11 +127,20 @@ function wrapLines(text, maxChars) {
   return lines;
 }
 
+const EXTRA_ICONS = {
+  linkedin: {
+    title: "LinkedIn",
+    slug: "linkedin",
+    path: "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
+  },
+};
+
 function getIcon(slug) {
   if (!slug) return null;
+  const normalized = slug.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (EXTRA_ICONS[normalized]) return EXTRA_ICONS[normalized];
   const key = "si" + slug.charAt(0).toUpperCase() + slug.slice(1).toLowerCase();
   if (simpleIcons[key]) return simpleIcons[key];
-  const normalized = slug.toLowerCase().replace(/[^a-z0-9]/g, "");
   for (const val of Object.values(simpleIcons)) {
     if (val && typeof val === "object" && val.slug === normalized) return val;
   }
@@ -652,7 +661,7 @@ async function renderProjectCard(project, index, theme) {
 }
 
 async function renderLinkCard(link, index, theme) {
-  const w = 300;
+  const w = 306;
   const h = 76;
   const icon = getIcon(link.slug);
   const iconSvg = icon
@@ -660,6 +669,11 @@ async function renderLinkCard(link, index, theme) {
     : fallbackIconSvg(theme.squares[3]);
   const fontCss = await buildFontCss(link.label);
   const delay = (index * 0.14).toFixed(2);
+  const iconW = 24;
+  const gap = 12;
+  const textW = link.label.length * 9.8;
+  const totalW = iconW + gap + textW;
+  const startX = Math.round((w - totalW) / 2);
   const css = `
     .linner { animation: linkPop 12s ease-in-out infinite; animation-delay: ${delay}s; }
     @keyframes linkPop {
@@ -670,8 +684,8 @@ async function renderLinkCard(link, index, theme) {
   `;
   const body = `
     <g class="linner">
-      <svg x="68" y="25" width="26" height="26" viewBox="0 0 24 24">${iconSvg}</svg>
-      <text x="112" y="44" font-size="16" font-weight="700" fill="${theme.text}">${esc(link.label)}</text>
+      <svg x="${startX}" y="26" width="${iconW}" height="${iconW}" viewBox="0 0 24 24">${iconSvg}</svg>
+      <text x="${startX + iconW + gap}" y="44" font-size="16" font-weight="700" fill="${theme.text}">${esc(link.label)}</text>
     </g>
   `;
   return cardWrap({ w, h, theme, css, fontCss, title: link.label, body });
@@ -729,6 +743,10 @@ function pictureTag(name, alt, width) {
 </picture>`;
 }
 
+function pictureTagInline(name, alt, width) {
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg" /><img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg"${width ? ` width="${width}"` : ""} /></picture>`;
+}
+
 function buildReadme(config) {
   const projects = (config.projects || []).slice(0, 4);
   const links = (config.links || []).slice(0, 4);
@@ -737,14 +755,14 @@ function buildReadme(config) {
   for (let i = 0; i < projects.length; i += 2) {
     const pair = projects
       .slice(i, i + 2)
-      .map((p, idx) => `<a href="${esc(p.url)}">${pictureTag(`project-${i + idx}`, p.name, "49%")}</a>`)
-      .join("\n");
+      .map((p, idx) => `<a href="${esc(p.url)}">${pictureTagInline(`project-${i + idx}`, p.name, "49%")}</a>`)
+      .join("&nbsp;");
     projectRows.push(`<p align="center">\n${pair}\n</p>`);
   }
 
   const linkRow = links
-    .map((l, idx) => `<a href="${esc(l.url)}">${pictureTag(`link-${idx}`, l.label, "23%")}</a>`)
-    .join("\n");
+    .map((l, idx) => `<a href="${esc(l.url)}">${pictureTagInline(`link-${idx}`, l.label, "24%")}</a>`)
+    .join("&nbsp;");
 
   const rocketInline = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/icon-rocket-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/icon-rocket-light.svg" /><img alt="About Me icon" src="profile/cards/icon-rocket-dark.svg" width="20" valign="middle" /></picture>`;
 
