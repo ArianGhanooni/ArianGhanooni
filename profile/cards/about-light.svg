@@ -29,32 +29,31 @@
     <rect x="36" y="29" width="10" height="10" rx="2" fill="#E1141A"/>
   <text x="54" y="38" font-size="14" font-weight="700" fill="#1E0B0C">recent commits</text>
   <text x="194" y="38" font-size="12" fill="#7A5E5A">latest 4 commits</text>
-    <rect x="1158" y="22" width="92" height="22" rx="6" fill="#F4EAE2" stroke="#EAD3CC" stroke-width="1"/>
-  <text x="1204" y="37" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5E5A">Sample data</text>
+    
     <line class="branch" x1="48" y1="78" x2="48" y2="192" stroke="#F08A80" stroke-width="2.5" stroke-linecap="round"/>
     <g class="row" style="animation-delay:0.00s">
         <circle cx="48" cy="78" r="6" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">ac39f9b</text>
-        <text x="148" y="82" font-size="14" fill="#1E0B0C">building backend services with Python and Django<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
-        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">today</text>
+        <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">a903395</text>
+        <text x="148" y="82" font-size="14" fill="#1E0B0C">Update profile README with animated red SVG cards<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">just now</text>
       </g>
 <g class="row" style="animation-delay:0.22s">
         <circle cx="48" cy="116" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">efde304</text>
-        <text x="148" y="120" font-size="14" fill="#1E0B0C">exploring databases, APIs, and clean architecture</text>
-        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">this week</text>
+        <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">75c1518</text>
+        <text x="148" y="120" font-size="14" fill="#1E0B0C">chore: sync asnaf-backend and asnaf-frontend from standalone reposito…</text>
+        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">25d ago</text>
       </g>
 <g class="row" style="animation-delay:0.44s">
         <circle cx="48" cy="154" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">0555320</text>
-        <text x="148" y="158" font-size="14" fill="#1E0B0C">shipping personal projects on GitHub to document my journey</text>
-        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#7A5E5A">last month</text>
+        <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">982e408</text>
+        <text x="148" y="158" font-size="14" fill="#1E0B0C">feat: initialize Asnaf unified repository with backend and frontend s…</text>
+        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#7A5E5A">1mo ago</text>
       </g>
 <g class="row" style="animation-delay:0.66s">
         <circle cx="48" cy="192" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
-        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">12c500d</text>
-        <text x="148" y="196" font-size="14" fill="#1E0B0C">init: computer software engineering student</text>
-        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#7A5E5A">2024</text>
+        <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">0c20eaf</text>
+        <text x="148" y="196" font-size="14" fill="#1E0B0C">Initial commit</text>
+        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#7A5E5A">1mo ago</text>
       </g>
   
 </svg>
