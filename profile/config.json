@@ -1,0 +1,94 @@
+{
+  "username": "ArianGhanooni",
+  "name": "ARIAN",
+  "role": "Computer Software Engineering student & backend developer (Python)",
+  "location": "Iran",
+  "about": [
+    {
+      "message": "building backend services with Python and Django",
+      "date": "today"
+    },
+    {
+      "message": "exploring databases, APIs, and clean architecture",
+      "date": "this week"
+    },
+    {
+      "message": "shipping personal projects on GitHub to document my journey",
+      "date": "last month"
+    },
+    {
+      "message": "init: computer software engineering student",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "Django", "slug": "django" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "SQLite", "slug": "sqlite" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS", "slug": "css" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "REST API", "slug": "fastapi" }
+  ],
+  "projects": [
+    {
+      "name": "ArianGhanooni.github.io",
+      "url": "https://github.com/ArianGhanooni/ArianGhanooni.github.io",
+      "description": "Personal website and portfolio hosted on GitHub Pages (sample entry).",
+      "language": "HTML",
+      "languageColor": "#E34F26",
+      "tags": ["portfolio", "web", "pages"]
+    },
+    {
+      "name": "OrderWorder",
+      "url": "https://github.com/ArianGhanooni",
+      "description": "Replace with your real project description and repo link (sample).",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "backend"]
+    },
+    {
+      "name": "hairline",
+      "url": "https://github.com/ArianGhanooni",
+      "description": "Replace with your real project description and repo link (sample).",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["django", "api"]
+    },
+    {
+      "name": "CS50 Web",
+      "url": "https://github.com/ArianGhanooni",
+      "description": "Replace with your real project description and repo link (sample).",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["web", "cs50", "fullstack"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": "https://instagram.com/YOUR_HANDLE"
+    },
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/ArianGhanooni"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/arnghn/"
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": "mailto:you@example.com"
+    }
+  ]
+}
