@@ -41,36 +41,36 @@
   ],
   "projects": [
     {
+      "name": "Asymmetric-Key-Encryption",
+      "url": "https://github.com/ArianGhanooni/Asymmetric-Key-Encryption",
+      "description": "Python desktop app for RSA key generation, encryption, and decryption with Tkinter GUI and SQLite.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["rsa", "tkinter", "sqlite"]
+    },
+    {
       "name": "ArianGhanooni.github.io",
       "url": "https://github.com/ArianGhanooni/ArianGhanooni.github.io",
-      "description": "Personal website and portfolio hosted on GitHub Pages (sample entry).",
+      "description": "Personal portfolio website built with HTML and CSS showcasing my skills and projects.",
       "language": "HTML",
       "languageColor": "#E34F26",
-      "tags": ["portfolio", "web", "pages"]
+      "tags": ["portfolio", "html", "css"]
     },
     {
-      "name": "OrderWorder",
-      "url": "https://github.com/ArianGhanooni",
-      "description": "Replace with your real project description and repo link (sample).",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["python", "backend"]
+      "name": "Serial-Validator",
+      "url": "https://github.com/ArianGhanooni/Serial-Validator",
+      "description": "A simple SMS verification web interface.",
+      "language": "CSS",
+      "languageColor": "#563D7C",
+      "tags": ["sms", "verification", "css"]
     },
     {
-      "name": "hairline",
-      "url": "https://github.com/ArianGhanooni",
-      "description": "Replace with your real project description and repo link (sample).",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["django", "api"]
-    },
-    {
-      "name": "CS50 Web",
-      "url": "https://github.com/ArianGhanooni",
-      "description": "Replace with your real project description and repo link (sample).",
+      "name": "ArianGhanooni",
+      "url": "https://github.com/ArianGhanooni/ArianGhanooni",
+      "description": "My GitHub profile README with animated SVG cards auto-updated via GitHub Actions.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "tags": ["web", "cs50", "fullstack"]
+      "tags": ["profile", "svg", "actions"]
     }
   ],
   "links": [
