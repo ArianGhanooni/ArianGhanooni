@@ -32,7 +32,7 @@
     
     <line x1="40" y1="238" x2="590" y2="238" stroke="#2E1A1C" stroke-width="1.5"/>
     <rect class="blk" style="animation-delay:0.00s" x="76" y="217" width="52" height="15" rx="3" fill="#5A0D12"/><rect class="blk" style="animation-delay:0.08s" x="76" y="198" width="52" height="15" rx="3" fill="#5A0D12"/><rect class="blk" style="animation-delay:0.16s" x="76" y="179" width="52" height="15" rx="3" fill="#5A0D12"/><rect class="blk" style="animation-delay:0.24s" x="76" y="160" width="52" height="15" rx="3" fill="#9A1218"/><rect class="blk" style="animation-delay:0.32s" x="76" y="141" width="52" height="15" rx="3" fill="#9A1218"/><rect class="blk" style="animation-delay:0.40s" x="76" y="122" width="52" height="15" rx="3" fill="#E1141A"/><rect class="blk" style="animation-delay:0.48s" x="76" y="103" width="52" height="15" rx="3" fill="#E1141A"/><rect class="blk" style="animation-delay:0.56s" x="76" y="84" width="52" height="15" rx="3" fill="#FF5A5E"/>
-      <text class="val" style="animation-delay:0.64s" x="102" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">357</text>
+      <text class="val" style="animation-delay:0.64s" x="102" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">358</text>
       <text x="102" y="260" text-anchor="middle" font-size="12" fill="#A98F8B">Commits</text>
 <rect class="blk" style="animation-delay:0.14s" x="184" y="217" width="52" height="15" rx="3" fill="#5A0D12"/>
       <text class="val" style="animation-delay:0.22s" x="210" y="207" text-anchor="middle" font-size="14" font-weight="700" fill="#FBF3EC">2</text>
