@@ -35,25 +35,25 @@
         <circle cx="48" cy="78" r="6" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
         <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">220bcac</text>
         <text x="148" y="82" font-size="14" fill="#FBF3EC">chore: initial import of CMMS codebase<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
-        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#A98F8B">19h ago</text>
+        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#A98F8B">yesterday</text>
       </g>
 <g class="row" style="animation-delay:0.22s">
         <circle cx="48" cy="116" r="6" fill="#140A0B" stroke="#E1141A" stroke-width="2.5"/>
         <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">a4c4e84</text>
         <text x="148" y="120" font-size="14" fill="#FBF3EC">Initial commit</text>
-        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#A98F8B">20h ago</text>
+        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#A98F8B">yesterday</text>
       </g>
 <g class="row" style="animation-delay:0.44s">
         <circle cx="48" cy="154" r="6" fill="#140A0B" stroke="#E1141A" stroke-width="2.5"/>
         <text x="74" y="158" font-size="14" fill="#E1141A" font-weight="700">04b253a</text>
         <text x="148" y="158" font-size="14" fill="#FBF3EC">chore: import ARTEX project source</text>
-        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#A98F8B">yesterday</text>
+        <text x="1240" y="158" text-anchor="end" font-size="12" fill="#A98F8B">2d ago</text>
       </g>
 <g class="row" style="animation-delay:0.66s">
         <circle cx="48" cy="192" r="6" fill="#140A0B" stroke="#E1141A" stroke-width="2.5"/>
         <text x="74" y="196" font-size="14" fill="#E1141A" font-weight="700">512bda2</text>
         <text x="148" y="196" font-size="14" fill="#FBF3EC">Initial commit</text>
-        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#A98F8B">yesterday</text>
+        <text x="1240" y="196" text-anchor="end" font-size="12" fill="#A98F8B">2d ago</text>
       </g>
   
 </svg>
