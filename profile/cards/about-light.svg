@@ -35,13 +35,13 @@
         <circle cx="48" cy="78" r="6" fill="#E1141A" stroke="#E1141A" stroke-width="2.5"/>
         <text x="74" y="82" font-size="14" fill="#E1141A" font-weight="700">220bcac</text>
         <text x="148" y="82" font-size="14" fill="#1E0B0C">chore: initial import of CMMS codebase<tspan fill="#E1141A" font-weight="700"> (HEAD -&gt; main)</tspan></text>
-        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">8h ago</text>
+        <text x="1240" y="82" text-anchor="end" font-size="12" fill="#7A5E5A">19h ago</text>
       </g>
 <g class="row" style="animation-delay:0.22s">
         <circle cx="48" cy="116" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
         <text x="74" y="120" font-size="14" fill="#E1141A" font-weight="700">a4c4e84</text>
         <text x="148" y="120" font-size="14" fill="#1E0B0C">Initial commit</text>
-        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">8h ago</text>
+        <text x="1240" y="120" text-anchor="end" font-size="12" fill="#7A5E5A">20h ago</text>
       </g>
 <g class="row" style="animation-delay:0.44s">
         <circle cx="48" cy="154" r="6" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5"/>
